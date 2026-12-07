@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "slobtest1.aternos.me",
-    "port": 27586,
+    "ip": "NullLegends.aternos.me",
+    "port": 38875,
     "version": "",
     "try-creative": false
   },
